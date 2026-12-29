@@ -1,0 +1,138 @@
+{
+ "versao": "8.9",
+ "arquivos": {
+  "android": {
+   "nome": "IronCanopy-Demo.apk",
+   "tipo": "application/vnd.android.package-archive",
+   "commit": "b342df4f81da596bad2cc6d7a41d03d5afc9f305",
+   "partes": [
+    {
+     "tamanho": 48000000,
+     "sha256": "f8a88c571add39e86a875afe32713daff706c41c8705241211ece38e469db09c"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "b4563a878e7f29b2ac9d2febd6bfeb0d3b1bba71f23c6179f46326ea08f81354"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "ec13cd5943b47f46211e4566be344dcf9c318de8176265618ae43f30bb2bd3ba"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "352076987d59b5852c2e8587d7766bdacd04e0f5007c13a42a0a9b8e60d56496"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "e552e773a9c3157a611b8200d2269fcdffb7988dd6e90dde9009da134b0d1a6d"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "a80e9c875e63fc632508e89a77001322d4f11ddb57e898f9ec87b49f662954f4"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "7d936ba5035080f3d14f56e26e8b0b68e3f5e7ea45c4b86ef3639b2674c3a59f"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "0bbeaf6d08a5a75bcf1767d62920d1a008ac293eed6593ec4f8bd0224a5172c7"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "c323a2a15654bbb209d2a8bc31a4ff6cb097ea369ca89b79301e52df77b9b54b"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "bf330633c2140435a92eb43eb671600e90c048185b7f9eb862a04f06f67ed312"
+    },
+    {
+     "tamanho": 39764025,
+     "sha256": "fc599a53884b321eb041f5a03a9c2a42d24667721676080829f0e6e65c464e60"
+    }
+   ]
+  },
+  "windows": {
+   "nome": "IronCanopy-Demo-Instalador.exe",
+   "tipo": "application/octet-stream",
+   "commit": "174376b565c12a929c9b5580bed6ae081342710b",
+   "partes": [
+    {
+     "tamanho": 48000000,
+     "sha256": "fadf9336188555bc1c9e70b079dbcfc50a3ecf2fa420c6c308e5651368388416"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "165b8f2ff44532ec3b29836063f5db70c340c1669281998291bc11f484becefb"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "a03eec98066c6569124369b4dea7608a79cb1d11fe22c2cc8aa5e315b750b74a"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "106cf48a2497ab1d0ac3619f6f10a4636b634cdba084da76c0a712e2ba37e3c6"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "96a880f0a6b1dd05e5e2b854baaf2039ce6c766b80555922efc875617e5f7032"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "0cce63ecd757ed912f54e4a992ce2660d1055dfe1d6996db6f4c6ea3db4dd2f0"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "d91e332bb189c1fc674c05b9cd629b1a69a2a4964698e77a65aba476422f16b6"
+    },
+    {
+     "tamanho": 20766473,
+     "sha256": "2b3cc209bf2c04b34dd3c5ec09f0811bc7e3af3867acf4a75c43fc2216d84ed6"
+    }
+   ]
+  },
+  "linux": {
+   "nome": "IronCanopy-Demo-Linux.AppImage",
+   "tipo": "application/octet-stream",
+   "commit": "8c629d4b54ba4c2281318ca93be5617b58513dd9",
+   "partes": [
+    {
+     "tamanho": 48000000,
+     "sha256": "7fb0d28e8c0221db65c21c466184c55e48b5fcabbff1e956b41f4acdd807851c"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "bf5279afd4029c849bc04f722fda2539a4600587d3a6838aec5b22fcccc32d65"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "b0e9dd187a106c71cedc82cbaa72e1654545d18167c477042b33b7f20cf001a0"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "5545a0c8e7126b2cdb605967ce74ba4a4b4e09fcfbf910a8955f045af46f04a8"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "b4f5bf60b0fcd1c763a45f3f702e8ec1a3eea875ece729ec83aa4e53950053f1"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "804273c7dbc979d796b83d0f19c9a462c63acbdc3a11894d6313e1e03b9fb434"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "98370588cf528b9f2258224c822baf9b65411b8cb721949589561f4ecb46be4b"
+    },
+    {
+     "tamanho": 48000000,
+     "sha256": "e617197fdcd57409368a9d84d3bf23dadccd0497c2f051d7e8c605e14cd63804"
+    },
+    {
+     "tamanho": 7109112,
+     "sha256": "e76c270ba426b82c1f422c91b613caf89c270d83e2091048c34fbf4a29ef17a0"
+    }
+   ]
+  }
+ }
+}

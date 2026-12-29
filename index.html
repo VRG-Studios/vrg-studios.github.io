@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iron Canopy: baixe a demo grátis</title>
+<meta name="description" content="Jogo de guerra em tempo real visto de cima, em desenvolvimento. Demo grátis, com Brasil e Colômbia, para Android, Windows e Linux.">
+<meta property="og:title" content="Iron Canopy: demo grátis para Android, Windows e Linux">
+<meta property="og:description" content="Comande a tropa vista de cima. Demo com dois mapas, duas missões, Brasil e Colômbia.">
+<meta property="og:image" content="https://vrg-studios.github.io/img/batalha.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1b2610">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="abertura">
+  <video autoplay muted loop playsinline poster="img/batalha.jpg" aria-label="Artilharia caindo sobre uma vila, vista de cima">
+    <source src="img/batalha-celular.mp4" media="(max-width:820px)" type="video/mp4">
+    <source src="img/batalha.mp4" type="video/mp4">
+  </video>
+  <nav>
+    <img src="img/vrg.webp" width="420" height="196" alt="VRG Studios">
+    <a href="#jogo">O jogo</a>
+    <a href="#baixar">Baixar</a>
+    <a href="#ajuda">Ajuda</a>
+  </nav>
+  <div class="chamada"><div>
+    <h1><img src="img/logo.webp" width="900" height="322" alt="Iron Canopy"></h1>
+    <p>Você comanda a tropa vista de cima: abre trincheira, manda comboio pela estrada e chama artilharia em cima da vila.</p>
+    <p class="estado">O jogo ainda está em desenvolvimento. Esta demo é grátis e limitada: mostra só uma parte dele.</p>
+    <div class="botoes" id="botoes"><a class="botao principal" data-sistema="android" href="#baixar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm0 3v14h10V4H7Zm3.5 15.5v1.5h3v-1.5h-3Z"/></svg><span><b>Baixar para Android</b><small>APK, 520 MB</small></span></a><a class="botao " data-sistema="windows" href="#baixar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-8v2h4v2H6v-2h4v-2H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm1 2v11h18V5H3Z"/></svg><span><b>Baixar para Windows</b><small>Instalador, 357 MB</small></span></a><a class="botao " data-sistema="linux" href="#baixar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-8v2h4v2H6v-2h4v-2H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm1 2v11h18V5H3Z"/></svg><span><b>Baixar para Linux</b><small>AppImage, 391 MB</small></span></a></div>
+  </div></div>
+</header>
+
+<main>
+<section class="faixa estrada" id="baixar"><div class="miolo">
+  <h2>Baixe e jogue</h2>
+  <p>É uma demo limitada da versão 8.9, em português: dois mapas, duas missões e dois exércitos. Não tem cadastro nem anúncio, e não precisa de internet para jogar.</p>
+  <div class="pistas">
+    <div class="pista">
+      <h3>No celular ou tablet</h3>
+      <a class="botao principal" data-sistema="android" href="#baixar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm0 3v14h10V4H7Zm3.5 15.5v1.5h3v-1.5h-3Z"/></svg><span><b>Baixar para Android</b><small>APK, 520 MB</small></span></a>
+      <ol>
+        <li>Quando terminar de baixar, toque no arquivo.</li>
+        <li>Se o Android pedir, permita que o navegador instale apps.</li>
+        <li>Toque em Instalar e abra o jogo.</li>
+      </ol>
+    </div>
+    <div class="pista">
+      <h3>No Windows</h3>
+      <a class="botao principal" data-sistema="windows" href="#baixar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-8v2h4v2H6v-2h4v-2H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm1 2v11h18V5H3Z"/></svg><span><b>Baixar para Windows</b><small>Instalador, 357 MB</small></span></a>
+      <ol>
+        <li>Abra o instalador que você baixou.</li>
+        <li>Se aparecer a tela azul do Windows, clique em Mais informações e em Executar assim mesmo.</li>
+        <li>Clique em Instalar. O atalho fica na área de trabalho.</li>
+      </ol>
+    </div>
+    <div class="pista">
+      <h3>No Linux</h3>
+      <a class="botao principal" data-sistema="linux" href="#baixar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-8v2h4v2H6v-2h4v-2H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm1 2v11h18V5H3Z"/></svg><span><b>Baixar para Linux</b><small>AppImage, 391 MB</small></span></a>
+      <ol>
+        <li>É um arquivo só, não precisa instalar nem extrair.</li>
+        <li>Nas propriedades do arquivo, marque a permissão para executar.</li>
+        <li>Dê dois cliques e o jogo abre.</li>
+      </ol>
+    </div>
+  </div>
+  <p class="aviso-iphone" id="iphone" hidden>Você está num iPhone ou iPad. A versão para eles está em preparação. Por enquanto dá para baixar no Android ou no PC.</p>
+</div></section>
+
+<section class="faixa mato" id="jogo"><div class="miolo">
+  <h2>A guerra que você vai comandar</h2>
+  <div class="cenas">
+    <figure class="c1"><img src="img/comboio.webp" width="1330" height="633" loading="lazy" alt="Comboio militar atingido na estrada ao lado de uma vila"><figcaption><h3>Sem caminhão, a frente para</h3>Munição e suprimento viajam de verdade pela estrada. Escolte o comboio, porque o inimigo também sabe por onde ele passa.</figcaption></figure>
+    <figure class="c2"><img src="img/artilharia.webp" width="1230" height="700" loading="lazy" alt="Granadas de artilharia caindo entre casas de telha"><figcaption><h3>Artilharia derruba casa</h3>O observador passa a coordenada e as granadas chegam segundos depois. Telhado cai, muro cai, e quem estava dentro também sente.</figcaption></figure>
+    <figure class="c3"><img src="img/paraquedas.webp" width="840" height="960" loading="lazy" alt="Helicóptero soltando paraquedistas sobre a vila"><figcaption><h3>Reforço vem do céu</h3>Você escolhe o ponto e os paraquedistas saltam. Se houver gente armada embaixo, o helicóptero leva tiro.</figcaption></figure>
+    <figure class="c4"><img src="img/resgate.webp" width="1070" height="770" loading="lazy" alt="Helicóptero de resgate pousando no quartel-general"><figcaption><h3>Ferido volta para casa</h3>O colega carrega, o helicóptero busca e a barraca de saúde trata.</figcaption></figure>
+    <figure class="c5"><img src="img/trincheira.webp" width="1600" height="708" loading="lazy" alt="Soldados dentro de uma trincheira com piso de madeira"><figcaption><h3>A tropa cava, vigia e dorme</h3>Você desenha a linha e a engenharia abre a vala. À noite, metade do grupo cochila enquanto a outra metade fica de olho.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="faixa terra" id="demo"><div class="miolo">
+  <h2>Na demo, Brasil contra Colômbia</h2>
+  <p class="intro">Você escolhe o lado. Cada exército tem cinco veículos e cinco tropas especiais, além da infantaria comum e do apoio.</p>
+  <div class="exercito">
+    <div><h3><img src="img/flag_br.webp" width="384" height="256" alt="">Brasil</h3><p>Guerreiros de Selva, Paraquedistas, Comandos, Caçadores e a equipe do Carl Gustaf. Os veículos são o caminhão, o Guaicurus, o Guarani, o Cascavel e o Osório.</p></div>
+    <div class="brasoes"><img src="img/b_br_rifle.webp" width="240" height="240" loading="lazy" alt="Infantaria"><img src="img/b_br_selva.webp" width="240" height="240" loading="lazy" alt="Guerra na selva"><img src="img/b_br_pqdt.webp" width="240" height="240" loading="lazy" alt="Brigada Paraquedista"><img src="img/b_br_cmd.webp" width="240" height="240" loading="lazy" alt="Comandos"><img src="img/b_br_apc.webp" width="240" height="240" loading="lazy" alt="Guaicurus"><img src="img/b_br_transport.webp" width="240" height="240" loading="lazy" alt="Guarani"><img src="img/b_br_cascavel.webp" width="240" height="240" loading="lazy" alt="Cascavel"><img src="img/b_br_osorio.webp" width="240" height="240" loading="lazy" alt="Osório"></div>
+  </div>
+  <div class="exercito">
+    <div><h3><img src="img/flag_co.webp" width="384" height="256" alt="">Colômbia</h3><p>Lanceros, Comando Jungla, Paracaidistas, Fuerzas Especiales e Francotiradores. Os veículos são o caminhão, o M113, o HMMWV, o Hunter TR-12 e o LAV III.</p></div>
+    <div class="brasoes"><img src="img/b_co_rifle.webp" width="240" height="240" loading="lazy" alt="Infantaria"><img src="img/b_co_jungla.webp" width="240" height="240" loading="lazy" alt="Comando Jungla"><img src="img/b_co_lanc.webp" width="240" height="240" loading="lazy" alt="Lanceros"><img src="img/b_co_paraca.webp" width="240" height="240" loading="lazy" alt="Paracaidistas"><img src="img/b_co_transport.webp" width="240" height="240" loading="lazy" alt="M113"><img src="img/b_co_hmmwv.webp" width="240" height="240" loading="lazy" alt="HMMWV"><img src="img/b_co_tr12.webp" width="240" height="240" loading="lazy" alt="Hunter TR-12"><img src="img/b_co_lav3.webp" width="240" height="240" loading="lazy" alt="LAV III"></div>
+  </div>
+</div></section>
+
+<section class="faixa areia"><div class="miolo">
+  <h2>Dois mapas e duas missões</h2>
+  <div class="mapas">
+    <figure><img src="img/mapa_serra.webp" width="720" height="720" loading="lazy" alt="Mapa da Serra do Quartel visto do alto"><figcaption><h3>Serra do Quartel</h3>Morros a oeste, o quartel velho no meio e vilas ao longo das estradas de terra. São 850 × 830 m.</figcaption></figure>
+    <figure><img src="img/mapa_campos.webp" width="720" height="720" loading="lazy" alt="Mapa dos Campos do Leste visto do alto"><figcaption><h3>Campos do Leste</h3>Plantações, campo aberto e uma cidade na estrada de asfalto. Bom para blindados. São 810 × 830 m.</figcaption></figure>
+    <div>
+      <ul>
+        <li><b>Resgate na Cidade Oeste</b><span>De noite, tire um sargento preso numa casa vigiada e traga ele de volta.</span></li>
+        <li><b>Escolta do Comboio</b><span>Leve quatro caminhões pela estrada, debaixo de chuva e com emboscada no caminho.</span></li>
+      </ul>
+      <p>Nos dois mapas você joga o modo Conflito, tomando região por região. No menu, o que aparece riscado com DEMO fica bloqueado nesta versão.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="faixa mato"><div class="miolo vem">
+  <div>
+    <h2>Ainda vem muito mais</h2>
+    <p>O jogo não está pronto. A demo é um pedaço dele, e estas partes ficaram fechadas porque ainda estão sendo feitas e testadas. No menu elas aparecem riscadas com DEMO ou marcadas com EM BREVE.</p>
+  </div>
+  <ul>
+    <li><b>Mais países</b><span>Venezuela e Argentina já têm tropas e blindados próprios. Paraguai, Chile e México vêm em breve.</span></li>
+    <li><b>Mais mapas</b><span>Usina da Mata, Vale dos Morros, Colinas do Riacho, Vila Ribeirinha e uma fazenda no Mato Grosso.</span></li>
+    <li><b>Mais missões</b><span>Desarmar estrada minada, evacuar feridos sob fogo, caçar um comandante e outras.</span></li>
+    <li><b>Mais tropas e veículos</b><span>Caatinga, montanha, fuzileiros navais, Centauro II e Sucuri II, entre outros.</span></li>
+    <li><b>Multiplayer</b><span>Jogar contra um amigo na mesma rede Wi‑Fi. Está em desenvolvimento.</span></li>
+    <li><b>iPhone e iPad</b><span>A versão está em preparação.</span></li>
+  </ul>
+</div></section>
+
+<section class="faixa ajuda" id="ajuda"><div class="miolo duvidas">
+  <h2>Antes de instalar</h2>
+  <div>
+    <details><summary>O que eu preciso ter?</summary><p>No celular, Android 7 ou mais novo, de 64 bits, e cerca de 1 GB livre. No Windows, versão 10 ou 11 de 64 bits. No Linux, qualquer distribuição atual de 64 bits, com placa de vídeo que aceite Vulkan ou OpenGL. Nos dois, cerca de 1 GB livre. Se a partida ficar pesada, baixe a qualidade em Configurações.</p></details>
+    <details><summary>Por que o Android ou o Windows mostra um aviso?</summary><p>Porque a demo ainda não está na Play Store nem na Steam. O sistema avisa sempre que um programa vem direto do site de quem fez. Baixe só por esta página.</p></details>
+    <details><summary>O download parou no meio. E agora?</summary><p>Deixe a página aberta e a tela ligada até acabar, de preferência no Wi‑Fi. Se você abriu o link dentro do WhatsApp ou do Instagram, abra no Chrome ou em outro navegador. Durante o download, tenha o dobro do tamanho do arquivo livre no aparelho.</p></details>
+    <details><summary>Preciso de internet para jogar?</summary><p>Só para baixar. Depois de instalado, o jogo funciona sem rede.</p></details>
+    <details><summary>Como instalo uma versão nova?</summary><p>Baixe de novo por aqui e instale por cima. Não precisa desinstalar a anterior. No Linux, basta trocar o arquivo.</p></details>
+    <details><summary>Tem para iPhone?</summary><p>Está em preparação. A Apple não deixa instalar um jogo direto do site, como no Android, então ela vai sair pela loja da própria Apple.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="miolo">
+  <img src="img/vrg.webp" width="420" height="196" alt="VRG Studios" loading="lazy">
+  <p>Iron Canopy Demo 8.9. Obra de ficção, sem ligação com as forças armadas de nenhum país.</p>
+  <a href="creditos.html">Créditos e licenças</a>
+</div></footer>
+
+<div class="andamento" id="andamento" role="status" hidden>
+  <div><b></b><small></small></div>
+  <button type="button">Cancelar</button>
+  <progress max="1" value="0" aria-label="Andamento do download"></progress>
+</div>
+
+<script>
+// Põe o download do aparelho da pessoa na frente
+{
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const meu = /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'windows' : /Linux|X11/.test(ua) ? 'linux' : 'android';
+  const caixa = document.getElementById('botoes');
+  for (const b of caixa.children) b.classList.toggle('principal', b.dataset.sistema === meu);
+  caixa.prepend(caixa.querySelector(`[data-sistema="${meu}"]`));
+  if (ios) document.getElementById('iphone').hidden = false;
+  const video = document.querySelector('video');
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) { video.removeAttribute('autoplay'); video.pause(); }
+}
+</script>
+<script src="baixar.js"></script>
+</body>
+</html>
